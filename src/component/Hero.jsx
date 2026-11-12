@@ -344,8 +344,9 @@ function Hero() {
                 <Mail size={18} />
               </a>
               <a
-                href="/Omkar_Warik_Resume.pdf"
-                download="Omkar_Resume.pdf"
+                href="https://drive.google.com/drive/u/0/folders/1DqN8PBwxi4jSlY5aI3n5gJ168PffXmkz"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="p-2 bg-[#111111] rounded-lg flex items-center gap-2 cursor-pointer hover:opacity-90"
               >
                 <FileUserIcon size={18} className="text-white" />
