@@ -38,6 +38,13 @@ import {
   SiNodedotjs,
   SiExpress,
   SiMongodb,
+  SiDrizzle,
+  SiPostgresql,
+  SiClerk,
+  SiLanggraph,
+  SiLangchain,
+  SiCloudflare,
+  SiDigitalocean,
   SiSocketdotio,
   SiOpenapiinitiative,
   SiBetterauth,
@@ -52,7 +59,7 @@ import {
   SiRender,
 } from "react-icons/si";
 import Devlens from "../assets/Devlens.jpeg";
-import Helio from "../assets/Helio.jpeg";
+import VoiceDesk from "../assets/VoiceDesk.jpeg";
 import QuickList from "../assets/QuickList.jpeg";
 import emoji from "../assets/emoji.jpeg";
 import Reveal from "./Reveal";
@@ -69,6 +76,21 @@ import {
 } from "./MorphingDialog";
 
 const projects = [
+  {
+    title: "VoiceDesk",
+    subtitle: "Voice-first AI order manager",
+    image: VoiceDesk,
+    imageClassName: "object-cover object-top",
+    description:
+      "Voice-first AI order manager for small shops. Owners speak orders in Hindi or English, Groq Whisper transcribes them, and a LangGraph agent manages orders in PostgreSQL. Every write pauses for the owner to approve, edit or cancel, and approvals survive refreshes. Clerk login keeps each user's orders private, with explainable order priority and agent-driven UI filters.",
+    tech: "React | TypeScript | Express.js | LangGraph.js | LangChain | PostgreSQL | Groq",
+    primaryLink: {
+      href: "https://voicedesk.omkarwarik1204.workers.dev",
+      label: "Website",
+      Icon: Link2,
+    },
+    source: "https://github.com/omkarwarik02/VoiceDesk",
+  },
   {
     title: "QuickList",
     subtitle: "Hyperlocal marketplace app",
@@ -99,21 +121,6 @@ const projects = [
       Icon: Link2,
     },
     source: "https://github.com/omkarwarik02/DevLens",
-  },
-  {
-    title: "Helio",
-    subtitle: "AI-powered study planner",
-    image: Helio,
-    imageClassName: "object-cover object-left-top",
-    description:
-      "AI-powered study planner. Generates personalised 7-day study plans, task breakdowns, and an AI chat assistant from user-provided subjects.",
-    tech: "Angular | Node.js | Express.js | MongoDB | Groq AI | Better Auth",
-    primaryLink: {
-      href: "https://helio-kohl.vercel.app/",
-      label: "Website",
-      Icon: Link2,
-    },
-    source: "https://github.com/omkarwarik02/Helio",
   },
 ];
 
@@ -228,11 +235,17 @@ const skills = [
   { label: "Node.js", Icon: SiNodedotjs, color: "#339933" },
   { label: "Express.js", Icon: SiExpress, color: "#000000" },
   { label: "MongoDB", Icon: SiMongodb, color: "#47A248" },
+  { label: "PostgreSQL", Icon: SiPostgresql, color: "#4169E1" },
   { label: "SQL", Icon: Database, color: "#4479A1" },
+  // Drizzle's brand lime (#C5F74F) is too faint on the white background.
+  { label: "Drizzle ORM", Icon: SiDrizzle, color: "#000000" },
   { label: "Socket.IO", Icon: SiSocketdotio, color: "#010101" },
   { label: "REST API", Icon: SiOpenapiinitiative, color: "#6BA539" },
   { label: "Better Auth", Icon: SiBetterauth, color: "#000000" },
   { label: "Firebase Auth", Icon: SiFirebase, color: "#FFCA28" },
+  { label: "Clerk", Icon: SiClerk, color: "#6C47FF" },
+  { label: "LangGraph.js", Icon: SiLanggraph, color: "#1C3C3C" },
+  { label: "LangChain", Icon: SiLangchain, color: "#1C3C3C" },
   { label: "Groq API", Icon: Zap, color: "#F55036" },
   { label: "Gemini API", Icon: SiGooglegemini, color: "#8E75B2" },
   { label: "Git", Icon: SiGit, color: "#F05032" },
@@ -240,6 +253,8 @@ const skills = [
   { label: "Postman", Icon: SiPostman, color: "#FF6C37" },
   { label: "Vercel", Icon: SiVercel, color: "#000000" },
   { label: "Render", Icon: SiRender, color: "#46E3B7" },
+  { label: "Cloudflare", Icon: SiCloudflare, color: "#F38020" },
+  { label: "DigitalOcean", Icon: SiDigitalocean, color: "#0080FF" },
   { label: "GitHub Actions", Icon: SiGithubactions, color: "#2088FF" },
 ];
 
