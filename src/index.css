@@ -1,1 +1,37 @@
+@import "./fonts.css";
 @import "tailwindcss";
+
+@theme {
+  /* colours */
+  --color-bg: #ffffff;
+  --color-ink: #111111;
+  --color-muted: #6e6e6e;
+  --color-underline: #c4c4c4;
+  --color-hairline: #e4e4e2;
+  --color-surface: #f3f3f2;
+  --color-surface-2: #f4f4f3;
+  --color-avatar: #ececec;
+
+  /* fonts */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* text sizes */
+  --text-body: 15px;
+  --text-body--line-height: 24px;
+  --text-about: 17px;
+  --text-about--line-height: 28px;
+  --text-title: 22px;
+  --text-title--line-height: 30px;
+  --text-meta: 14px;
+  --text-small: 13px;
+
+  /* layout */
+  --container-column: 460px;
+  --container-grid: 980px;
+  --radius-card: 22px;
+}
+
+body {
+  @apply bg-bg text-ink font-sans text-body antialiased;
+}
