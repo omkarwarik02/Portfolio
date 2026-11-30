@@ -55,6 +55,7 @@ export const profile = {
   name: "Omkar Warik",
   role: "Full-stack developer and AI builder",
   initials: "OW",
+  photo: "/avatar.jpeg",
   about: [
     { text: "I'm a " },
     { text: "full-stack developer", strong: true },
