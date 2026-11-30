@@ -1,4 +1,4 @@
-import { useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { HiSpeakerWave, HiSpeakerXMark } from "react-icons/hi2";
 
 // Feathered edges: two gradients (left↔right and top↔bottom) intersected, so all four
@@ -20,6 +20,29 @@ export function BeachVideo() {
   const videoRef = useRef<HTMLVideoElement>(null);
   // Browsers only autoplay muted video, so it starts muted and the visitor opts in to sound.
   const [muted, setMuted] = useState(true);
+  // The video file is only attached once the section nears the screen, so it doesn't
+  // compete with the rest of the page while it first loads.
+  const [shouldLoad, setShouldLoad] = useState(false);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setShouldLoad(true);
+          void video.play().catch(() => {});
+        } else {
+          // Off screen: stop decoding frames nobody can see.
+          video.pause();
+        }
+      },
+      { rootMargin: "300px 0px" },
+    );
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
 
   const toggleSound = () => {
     const video = videoRef.current;
@@ -33,12 +56,12 @@ export function BeachVideo() {
     <section className="mx-auto flex w-full max-w-grid flex-col items-center gap-4 px-6 pb-32">
       <video
         ref={videoRef}
-        src="/konkan_beach_3d_novehicle.mp4"
-        autoPlay
+        src={shouldLoad ? "/konkan_beach_3d_novehicle.mp4" : undefined}
+        autoPlay={shouldLoad}
         loop
         muted
         playsInline
-        preload="metadata"
+        preload="none"
         aria-label="Konkan beach"
         style={fadeMask}
         // Native 4:3 frame (1440×1080), so none of the video is cropped away.

@@ -1,2 +1,2 @@
-/* Inter from Google Fonts: 400 regular, 500 medium, 600 semibold */
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+/* Inter (400 regular, 500 medium, 600 semibold) is loaded from Google Fonts in index.html,
+   with preconnect hints, so it downloads in parallel instead of via a CSS @import chain. */
