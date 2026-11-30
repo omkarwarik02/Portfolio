@@ -1,2 +1,2 @@
-/* Inter (400 regular, 500 medium, 600 semibold) is loaded from Google Fonts in index.html,
-   with preconnect hints, so it downloads in parallel instead of via a CSS @import chain. */
+/* Inter is self-hosted via @fontsource-variable/inter (imported in main.tsx), so it is served
+   from this site with the rest of the page instead of from Google Fonts. */

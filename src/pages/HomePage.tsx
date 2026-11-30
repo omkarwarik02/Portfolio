@@ -28,11 +28,11 @@ export default function HomePage(){
     return(
         <>
         <main className="mx-auto flex flex-col max-w-column gap-24 px-6 pt-30 pb-32">
-          {/* The first sections are staggered on page load; the rest fade in as you scroll to them. */}
+          
           <Reveal><Header /></Reveal>
-          <Reveal delay={0.08}><About /></Reveal>
-          <Reveal delay={0.16}><NoteList heading="Projects" items={projectItems} /></Reveal>
-          <Reveal delay={0.24}><NoteList heading="Open Source" items={openSourceItems}/></Reveal>
+          <Reveal delay={0.04}><About /></Reveal>
+          <Reveal delay={0.08}><NoteList heading="Projects" items={projectItems} /></Reveal>
+          <Reveal delay={0.12}><NoteList heading="Open Source" items={openSourceItems}/></Reveal>
           <Reveal><NoteList  heading="Education" items={education}/></Reveal>
           <Reveal><Elsewhere /></Reveal>
           <Reveal><GitHubGrid /></Reveal>

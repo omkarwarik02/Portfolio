@@ -26,10 +26,10 @@ export default function DetailPage({ items }: { items: DetailItem[] }) {
       <Reveal>
         <BackLink />
       </Reveal>
-      <Reveal delay={0.08}>
+      <Reveal delay={0.04}>
         <PageHeader title={item.title} description={item.description} stats={item.stats} />
       </Reveal>
-      <Reveal delay={0.16}>
+      <Reveal delay={0.08}>
         <ProjectMedia key={item.slug} image={item.image} details={item.details} />
       </Reveal>
 
