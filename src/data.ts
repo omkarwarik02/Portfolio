@@ -29,7 +29,7 @@ export type TextPart = { text: string; strong?: boolean };
 
 export type LinkItem = { label: string; href: string };
 
-export type Stat = { value: string; label: string };
+export type Stat = { value: string; label?: string };
 
 export type DetailEntry = { title: string; text: string; tag?: string; href?: string };
 
@@ -80,8 +80,8 @@ export const projects: DetailItem[] = [
       "The owner stays in control: every change the agent wants to make pauses for them to approve, edit or cancel, and pending approvals survive a page refresh. Clerk login keeps each user's orders private.",
     ],
     stats: [
-      { value: "2026", label: "year" },
-      { value: "Building", label: "status" },
+      { value: "2026" },
+      { value: "Building" },
     ],
     sections: [
       {
@@ -113,8 +113,9 @@ export const projects: DetailItem[] = [
       "When a buyer finds something they like, they can contact the seller instantly on WhatsApp. Push notifications let buyers know when something new is listed near them.",
     ],
     stats: [
-      { value: "2026", label: "year" },
-      { value: "Mobile", label: "platform" },
+      { value: "2026" },
+      { value: "Android app" },
+      { value: "Live" },
     ],
     sections: [
       {
@@ -141,7 +142,11 @@ export const projects: DetailItem[] = [
     details: [
       "Paste your code into DevLens and it returns a detailed AI review: a rating, concrete suggestions for improvement, and the best practices to follow. It works across 6 programming languages.",
     ],
-    stats: [{ value: "2025", label: "year" }],
+    stats: [
+      { value: "2025" },
+      { value: "Live" },
+      { value: "6", label: "languages" },
+    ],
     sections: [
       {
         heading: "Features",
@@ -168,8 +173,9 @@ export const openSource: DetailItem[] = [
     description: "A React component library I built and publish on npm.",
     image: { src: "/open-source/stark.jpeg", alt: "stark showcase website" },
     stats: [
-      { value: "v1.5.0", label: "latest" },
-      { value: "900+", label: "downloads" },
+      { value: "2026" },
+      { value: "v1.5.0" },
+      { value: "900+", label: "npm downloads" },
       { value: "8", label: "components" },
     ],
     sections: [
@@ -202,8 +208,9 @@ export const openSource: DetailItem[] = [
     note: "Contributor to an open-source MERN Kanban app",
     description: "An open-source MERN Kanban app. I contribute fixes and features to it.",
     stats: [
+      { value: "2026" },
+      { value: "Contributor" },
       { value: "3", label: "pull requests" },
-      { value: "Contributor", label: "role" },
     ],
     sections: [
       {
