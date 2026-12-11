@@ -81,7 +81,7 @@ export const projects: DetailItem[] = [
     ],
     stats: [
       { value: "2026" },
-      { value: "Building" },
+      { value: "Live" },
     ],
     sections: [
       {
