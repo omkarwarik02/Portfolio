@@ -55,6 +55,7 @@ export const profile = {
   name: "Omkar Warik",
   role: "Full-stack developer and AI builder",
   initials: "OW",
+  photo: "/avatar.jpeg",
   about: [
     { text: "I'm a " },
     { text: "full-stack developer", strong: true },
@@ -63,6 +64,7 @@ export const profile = {
     { text: " with the MERN stack." },
   ] as TextPart[],
   basedIn: "Navi Mumbai, India",
+  email: "omkarwarik1204@gmail.com",
 };
 
 
@@ -246,7 +248,7 @@ export const elsewhere: LinkItem[] = [
   { label: "LinkedIn", href: "https://linkedin.com/in/omkar-warik-" },
   { label: "npm", href: "https://www.npmjs.com/package/@omkarwarik1204/stark" },
   { label: "Resume", href: "https://drive.google.com/drive/u/0/folders/1Z0Buu8s750APuSaGcH2vDzvO6QSilT_y" },
-  { label: "omkarwarik1204@gmail.com", href: "mailto:omkarwarik1204@gmail.com" },
+  { label: profile.email, href: `mailto:${profile.email}` },
 ];
 
 export const stack: StackItem[] = [
