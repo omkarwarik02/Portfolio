@@ -1,4 +1,5 @@
 import { profile } from "../data";
+import { About } from "./About";
 
 
 export function Header(){
@@ -16,6 +17,7 @@ return(
             
             <h1 className="m-0 text-body font-medium">{profile.name}</h1>
             <span className="text-muted">{profile.role}</span>
+            <About />
         </div>
     </header>
     

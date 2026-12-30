@@ -2,7 +2,7 @@ import { profile } from "../data";
 
 export function About(){
     return(
-        <section className="flex flex-col gap-3.5">
+        <section className="mt-2 flex flex-col gap-3.5">
             <p className="m-0 text-about text-muted">
                 {profile.about.map((part,i)=>
                 part.strong ? (

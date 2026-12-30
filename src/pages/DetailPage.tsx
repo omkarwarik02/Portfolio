@@ -23,10 +23,8 @@ export default function DetailPage({ items }: { items: DetailItem[] }) {
   return (
     // key: switching between two detail pages remounts, so the entrance animation replays.
     <main key={item.slug} className="mx-auto flex max-w-column flex-col gap-14 px-6 pt-24 pb-30">
+      <BackLink />
       <Reveal>
-        <BackLink />
-      </Reveal>
-      <Reveal delay={0.04}>
         <PageHeader title={item.title} description={item.description} stats={item.stats} />
       </Reveal>
       <Reveal delay={0.08}>

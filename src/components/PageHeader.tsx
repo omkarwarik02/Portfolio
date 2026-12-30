@@ -10,8 +10,9 @@ export function PageHeader({ title, description,stats}:PageHeaderProps){
             <p className="m-0 text-muted">{description}</p>
             <div className="flex flex-wrap gap-x-[18px] gap-y-1 pt-2.5 text-meta text-muted">
                 {stats.map((s) =>(
-                    <span key={s.label}>
-                        <span>{s.value}</span> {s.label}
+                    <span key={`${s.value}-${s.label ?? ""}`}>
+                        {s.value}
+                        {s.label && ` ${s.label}`}
                     </span>
                 ))}
             </div>

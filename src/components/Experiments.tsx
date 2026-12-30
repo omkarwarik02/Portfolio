@@ -35,7 +35,7 @@ export function Experiments() {
 
         <ExperimentCard caption="FileDownloadButton · get my resume">
           <FileDownloadButton
-            href="/Omkar_Warik_Resume.pdf"
+            href="https://drive.google.com/file/d/1oelSIcbp1veehb-FGMxheH26FmZ77y9L/view?usp=sharing"
             download="Omkar_Warik_Resume.pdf"
           />
         </ExperimentCard>

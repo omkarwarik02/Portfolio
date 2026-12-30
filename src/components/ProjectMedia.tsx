@@ -18,8 +18,6 @@ export function ProjectMedia({ image, details }: ProjectMediaProps) {
           alt={image.alt}
           loading="lazy"
           onError={() => setImageFailed(true)}
-          // Breaks out of the narrow page column to the Experiments grid width (980px),
-          // shrinking to the viewport minus page padding on smaller screens.
           className="relative left-1/2 aspect-video w-[min(calc(var(--container-grid)-3rem),calc(100vw-3rem))] max-w-none -translate-x-1/2 rounded-card bg-surface object-contain"
         />
       )}
