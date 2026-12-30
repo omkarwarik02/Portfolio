@@ -64,6 +64,7 @@ export const profile = {
     { text: " with the MERN stack." },
   ] as TextPart[],
   basedIn: "Navi Mumbai, India",
+  email: "omkarwarik1204@gmail.com",
 };
 
 
@@ -254,7 +255,7 @@ export const elsewhere: LinkItem[] = [
   { label: "LinkedIn", href: "https://linkedin.com/in/omkar-warik-" },
   { label: "npm", href: "https://www.npmjs.com/package/@omkarwarik1204/stark" },
   { label: "Resume", href: "https://drive.google.com/file/d/1oelSIcbp1veehb-FGMxheH26FmZ77y9L/view?usp=sharing" },
-  { label: "omkarwarik1204@gmail.com", href: "mailto:omkarwarik1204@gmail.com" },
+  { label: profile.email, href: `mailto:${profile.email}` },
 ];
 
 export const stack: StackItem[] = [

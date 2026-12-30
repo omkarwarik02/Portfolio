@@ -4,6 +4,7 @@ import { education, openSource, projects } from "../data";
 import { NoteList } from "../components/NoteList";
 import { Elsewhere } from "../components/Elsewhere";
 import { Experiments } from "../components/Experiments";
+import { Contact } from "../components/Contact";
 import { GitHubGrid } from "../components/GitHubGrid";
 import { Stack } from "../components/Stack";
 import { Reveal } from "../components/Reveal";
@@ -37,6 +38,7 @@ export default function HomePage(){
           <Reveal><Stack /></Reveal>
         </main>
           <Reveal><Experiments /></Reveal>
+          <Reveal><Contact /></Reveal>
           </>
     )
 }
