@@ -253,7 +253,7 @@ export const elsewhere: LinkItem[] = [
   { label: "GitHub", href: "https://github.com/omkarwarik02" },
   { label: "LinkedIn", href: "https://linkedin.com/in/omkar-warik-" },
   { label: "npm", href: "https://www.npmjs.com/package/@omkarwarik1204/stark" },
-  { label: "Resume", href: "https://drive.google.com/drive/u/0/folders/1Z0Buu8s750APuSaGcH2vDzvO6QSilT_y" },
+  { label: "Resume", href: "https://drive.google.com/file/d/1oelSIcbp1veehb-FGMxheH26FmZ77y9L/view?usp=sharing" },
   { label: "omkarwarik1204@gmail.com", href: "mailto:omkarwarik1204@gmail.com" },
 ];
 
